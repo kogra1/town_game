@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ironsand: Gladiator's Rise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topbar">
+    <div class="tb-group tb-left">
+      <button id="btn-town" class="tb-btn hidden" title="Return to town">&#9664; Town</button>
+      <div class="tb-brand">IRONSAND</div>
+      <div id="tb-scene" class="tb-scene">Town</div>
+    </div>
+    <div class="tb-group tb-center">
+      <div class="tb-gold" title="Gold"><span class="coin"></span><span id="tb-gold">0</span></div>
+      <div class="tb-shards" title="Shards: trade them to the Collector at your house"><span class="shard-ico"></span><span id="tb-shards">0</span></div>
+      <div class="tb-level">
+        <span class="tb-lv">Lv <b id="tb-level">1</b></span>
+        <div class="xpbar"><div id="tb-xpfill"></div><span id="tb-xptext">0 / 0 XP</span></div>
+      </div>
+    </div>
+    <div class="tb-group tb-right">
+      <button id="btn-stats" class="tb-btn" title="Attributes and trained skills">Stats <span id="tb-points" class="badge hidden">0</span></button>
+      <button id="btn-loadout" class="tb-btn" title="Gear, skills and talents">Loadout</button>
+      <button id="btn-sound" class="tb-btn tb-icon" title="Toggle sound">&#9835;</button>
+      <button id="btn-settings" class="tb-btn tb-icon" title="Settings and controls">&#9881;</button>
+    </div>
+  </header>
+
+  <main id="stage-wrap">
+    <div id="stage">
+      <canvas id="game" width="1280" height="720"></canvas>
+      <div id="overlay"></div>
+      <div id="toast-root"></div>
+      <div id="modal-root"></div>
+    </div>
+  </main>
+
+  <!-- Optional image overrides for placeholder art (see README). -->
+  <script src="assets/manifest.js"></script>
+
+  <!-- Core: data, save, progression (no rendering) -->
+  <script src="js/core/util.js"></script>
+  <script src="js/core/data.js"></script>
+  <script src="js/core/save.js"></script>
+  <script src="js/core/progression.js"></script>
+
+  <!-- Simulation (no rendering) -->
+  <script src="js/sim/battle.js"></script>
+  <script src="js/sim/drills.js"></script>
+
+  <!-- Rendering (reads simulation state, never changes it) -->
+  <script src="js/render/art.js"></script>
+  <script src="js/render/gear.js"></script>
+  <script src="js/render/fx.js"></script>
+  <script src="js/render/town.js"></script>
+  <script src="js/render/drills.js"></script>
+  <script src="js/render/battle.js"></script>
+
+  <!-- Platform, UI and scenes -->
+  <script src="js/audio.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/ui/ui.js"></script>
+  <script src="js/ui/windows.js"></script>
+  <script src="js/ui/debug.js"></script>
+  <script src="js/scenes/town.js"></script>
+  <script src="js/scenes/training.js"></script>
+  <script src="js/scenes/arena.js"></script>
+  <script src="js/scenes/shop.js"></script>
+  <script src="js/scenes/house.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
